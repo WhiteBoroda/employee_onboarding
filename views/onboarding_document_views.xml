@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Onboarding Document Tree View -->
+    <record id="view_onboarding_document_tree" model="ir.ui.view">
+        <field name="name">onboarding.document.tree</field>
+        <field name="model">onboarding.document</field>
+<field name="arch" type="xml">
+            <tree string="Onboarding Documents">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="template_id"/>
+                <field name="document_type" widget="badge"/>
+                <field name="signature_type" widget="badge"/>
+                <field name="is_blocking" widget="boolean_toggle"/>
+                <field name="required" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Onboarding Document Form View -->
+    <record id="view_onboarding_document_form" model="ir.ui.view">
+        <field name="name">onboarding.document.form</field>
+        <field name="model">onboarding.document</field>
+        <field name="arch" type="xml">
+            <form string="Onboarding Document">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name" class="oe_edit_only"/>
+                        <h1>
+                            <field name="name" placeholder="e.g., Non-Disclosure Agreement"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="template_id"/>
+                            <field name="sequence"/>
+                            <field name="document_type"/>
+                            <field name="signature_type"/>
+                        </group>
+                        <group>
+                            <field name="is_blocking" widget="boolean_toggle"/>
+                            <field name="required" widget="boolean_toggle"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Signature Configuration">
+                            <group>
+                                <group string="Odoo Sign" attrs="{'invisible': [('signature_type', '!=', 'sign')]}">
+                                    <field name="sign_template_id"
+                                           attrs="{'required': [('signature_type', '=', 'sign')]}"/>
+                                </group>
+
+                                <group string="id.gov.ua (Qualified Electronic Signature)"
+                                       attrs="{'invisible': [('signature_type', '!=', 'idgovua')]}">
+                                    <field name="attachment_id" widget="binary" filename="name"
+                                           attrs="{'required': [('signature_type', '=', 'idgovua')]}"/>
+                                    <div class="alert alert-info" role="alert">
+                                        <p><strong>Note:</strong> Upload the PDF document that employees will sign with their qualified electronic signature via id.gov.ua.</p>
+                                    </div>
+                                </group>
+
+                                <group string="No Signature Required"
+                                       attrs="{'invisible': [('signature_type', '!=', 'none')]}">
+                                    <field name="attachment_id" widget="binary" filename="name"/>
+                                    <div class="alert alert-info" role="alert">
+                                        <p><strong>Note:</strong> This document is for informational purposes only and does not require a signature.</p>
+                                    </div>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="Access Control">
+                            <group>
+                                <field name="job_position_ids" widget="many2many_tags"
+                                       placeholder="Leave empty to apply to all job positions"/>
+                                <field name="department_ids" widget="many2many_tags"
+                                       placeholder="Leave empty to apply to all departments"/>
+                            </group>
+                            <div class="alert alert-info mt-3" role="alert">
+                                <p><strong>Access Control:</strong> If specific job positions or departments are selected, this document will only be included in onboarding processes for employees matching these criteria. If left empty, the template's settings will be used, or the document will apply to all employees.</p>
+                            </div>
+                        </page>
+
+                        <page string="Dependencies">
+                            <group>
+                                <field name="requires_document_ids" widget="many2many_tags"
+                                       domain="[('template_id', '=', template_id), ('id', '!=', id)]"
+                                       placeholder="Documents that must be signed before this one"/>
+                            </group>
+                            <div class="alert alert-warning mt-3" role="alert">
+                                <p><strong>Document Dependencies:</strong> Select documents that must be signed before this document becomes available. This creates a signing sequence. Be careful not to create circular dependencies.</p>
+                            </div>
+                        </page>
+
+                        <page string="Description">
+                            <field name="description" widget="html"
+                                   placeholder="Provide instructions or information about this document..."/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Onboarding Document Kanban View -->
+    <record id="view_onboarding_document_kanban" model="ir.ui.view">
+        <field name="name">onboarding.document.kanban</field>
+        <field name="model">onboarding.document</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="document_type" class="o_kanban_small_column">
+                <field name="name"/>
+                <field name="template_id"/>
+                <field name="document_type"/>
+                <field name="signature_type"/>
+                <field name="required"/>
+                <field name="is_blocking"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <div class="o_kanban_content">
+                                <div class="o_kanban_record_top">
+                                    <div class="o_kanban_record_headings">
+                                        <strong class="o_kanban_record_title">
+                                            <field name="name"/>
+                                        </strong>
+                                    </div>
+                                    <div class="o_kanban_record_top_right">
+                                        <field name="sequence" widget="handle"/>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_body">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <span class="badge badge-pill"
+                                                  t-attf-class="badge-#{
+                                                      'primary' if record.signature_type.raw_value == 'idgovua' else
+                                                      'info' if record.signature_type.raw_value == 'sign' else
+                                                      'secondary'
+                                                  }">
+                                                <field name="signature_type"/>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-2">
+                                        <div class="col-6" t-if="record.required.raw_value">
+                                            <span class="badge badge-danger">Required</span>
+                                        </div>
+                                        <div class="col-6" t-if="record.is_blocking.raw_value">
+                                            <span class="badge badge-warning">Blocking</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_bottom">
+                                    <div class="oe_kanban_bottom_left">
+                                        <field name="template_id"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <!-- Onboarding Document Search View -->
+    <record id="view_onboarding_document_search" model="ir.ui.view">
+        <field name="name">onboarding.document.search</field>
+        <field name="model">onboarding.document</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="template_id"/>
+                <field name="document_type"/>
+
+                <filter name="required" string="Required"
+                        domain="[('required', '=', True)]"/>
+                <filter name="blocking" string="Blocking"
+                        domain="[('is_blocking', '=', True)]"/>
+
+                <separator/>
+
+                <filter name="signature_idgovua" string="id.gov.ua Signature"
+                        domain="[('signature_type', '=', 'idgovua')]"/>
+                <filter name="signature_sign" string="Odoo Sign"
+                        domain="[('signature_type', '=', 'sign')]"/>
+                <filter name="signature_none" string="No Signature"
+                        domain="[('signature_type', '=', 'none')]"/>
+
+                <separator/>
+
+                <filter name="type_nda" string="NDA"
+                        domain="[('document_type', '=', 'nda')]"/>
+                <filter name="type_contract" string="Contract"
+                        domain="[('document_type', '=', 'contract')]"/>
+                <filter name="type_policy" string="Policy"
+                        domain="[('document_type', '=', 'policy')]"/>
+                <filter name="type_regulation" string="Regulation"
+                        domain="[('document_type', '=', 'regulation')]"/>
+                <filter name="type_training" string="Training"
+                        domain="[('document_type', '=', 'training')]"/>
+
+                <group expand="0" string="Group By">
+                    <filter name="group_by_template" string="Template"
+                            context="{'group_by': 'template_id'}"/>
+                    <filter name="group_by_document_type" string="Document Type"
+                            context="{'group_by': 'document_type'}"/>
+                    <filter name="group_by_signature_type" string="Signature Type"
+                            context="{'group_by': 'signature_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- Actions -->
+    <record id="action_onboarding_document" model="ir.actions.act_window">
+        <field name="name">Onboarding Documents</field>
+        <field name="res_model">onboarding.document</field>
+        <field name="view_mode">tree,kanban,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first onboarding document
+            </p>
+            <p>
+                Define documents that employees need to review and sign during onboarding.
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Item -->
+    <menuitem id="menu_onboarding_document"
+              name="Documents"
+              parent="menu_onboarding_config"
+              action="action_onboarding_document"
+              sequence="20"
+              groups="group_onboarding_manager"/>
+</odoo>

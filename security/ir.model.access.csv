@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_onboarding_template_manager,onboarding.template.manager,model_onboarding_template,group_onboarding_manager,1,1,1,1
+access_onboarding_template_user,onboarding.template.user,model_onboarding_template,group_onboarding_user,1,0,0,0
+access_onboarding_document_manager,onboarding.document.manager,model_onboarding_document,group_onboarding_manager,1,1,1,1
+access_onboarding_document_user,onboarding.document.user,model_onboarding_document,group_onboarding_user,1,0,0,0
+access_onboarding_process_manager,onboarding.process.manager,model_onboarding_process,group_onboarding_manager,1,1,1,1
+access_onboarding_process_user,onboarding.process.user,model_onboarding_process,group_onboarding_user,1,1,1,0
+access_onboarding_process_portal,onboarding.process.portal,model_onboarding_process,base.group_portal,1,0,0,0
+access_onboarding_signing_manager,onboarding.signing.manager,model_onboarding_signing,group_onboarding_manager,1,1,1,1
+access_onboarding_signing_user,onboarding.signing.user,model_onboarding_signing,group_onboarding_user,1,1,1,0
+access_onboarding_signing_portal,onboarding.signing.portal,model_onboarding_signing,base.group_portal,1,1,0,0

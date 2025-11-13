@@ -1,0 +1,10 @@
+# Employee Onboarding Module - Python Dependencies
+
+# Cryptography library for certificate verification and signature validation
+cryptography>=41.0.0
+
+# HTTP requests library (usually already installed with Odoo)
+requests>=2.31.0
+
+# Optional: Additional security libraries
+# pyOpenSSL>=23.0.0  # For advanced SSL/TLS features

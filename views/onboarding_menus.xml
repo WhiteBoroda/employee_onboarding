@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Main Menu -->
+    <menuitem id="menu_onboarding_root"
+              name="Onboarding"
+              sequence="65"
+              web_icon="employee_onboarding,static/description/icon.png"
+              groups="group_onboarding_user,group_onboarding_manager"/>
+
+    <!-- Configuration Menu -->
+    <menuitem id="menu_onboarding_config"
+              name="Configuration"
+              parent="menu_onboarding_root"
+              sequence="100"
+              groups="group_onboarding_manager"/>
+
+    <menuitem id="menu_onboarding_template"
+              name="Templates"
+              parent="menu_onboarding_config"
+              action="action_onboarding_template"
+              sequence="10"/>
+
+    <!-- Processes Menu -->
+    <menuitem id="menu_onboarding_process"
+              name="Processes"
+              parent="menu_onboarding_root"
+              action="action_onboarding_process"
+              sequence="10"/>
+
+    <menuitem id="menu_onboarding_signing"
+              name="Document Signings"
+              parent="menu_onboarding_root"
+              action="action_onboarding_signing"
+              sequence="20"
+              groups="group_onboarding_manager"/>
+</odoo>

@@ -1,0 +1,937 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* employee_onboarding
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 12:00+0000\n"
+"PO-Revision-Date: 2025-01-01 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: employee_onboarding
+#: model:ir.model,name:employee_onboarding.model_onboarding_template
+msgid "Onboarding Template"
+msgstr "Шаблон онбордингу"
+
+#. module: employee_onboarding
+#: model:ir.model,name:employee_onboarding.model_onboarding_document
+msgid "Onboarding Document"
+msgstr "Документ онбордингу"
+
+#. module: employee_onboarding
+#: model:ir.model,name:employee_onboarding.model_onboarding_process
+msgid "Employee Onboarding Process"
+msgstr "Процес адаптації співробітника"
+
+#. module: employee_onboarding
+#: model:ir.model,name:employee_onboarding.model_onboarding_signing
+msgid "Document Signing Record"
+msgstr "Запис підписання документа"
+
+#. module: employee_onboarding
+#: model:ir.ui.menu,name:employee_onboarding.menu_onboarding_root
+msgid "Onboarding"
+msgstr "Онбординг"
+
+#. module: employee_onboarding
+#: model:ir.ui.menu,name:employee_onboarding.menu_onboarding_config
+msgid "Configuration"
+msgstr "Налаштування"
+
+#. module: employee_onboarding
+#: model:ir.ui.menu,name:employee_onboarding.menu_onboarding_template
+#: model:ir.actions.act_window,name:employee_onboarding.action_onboarding_template
+msgid "Templates"
+msgstr "Шаблони"
+
+#. module: employee_onboarding
+#: model:ir.ui.menu,name:employee_onboarding.menu_onboarding_document
+#: model:ir.actions.act_window,name:employee_onboarding.action_onboarding_document
+msgid "Documents"
+msgstr "Документи"
+
+#. module: employee_onboarding
+#: model:ir.ui.menu,name:employee_onboarding.menu_onboarding_process
+#: model:ir.actions.act_window,name:employee_onboarding.action_onboarding_process
+msgid "Processes"
+msgstr "Процеси"
+
+#. module: employee_onboarding
+#: model:ir.ui.menu,name:employee_onboarding.menu_onboarding_signing
+#: model:ir.actions.act_window,name:employee_onboarding.action_onboarding_signing
+msgid "Document Signings"
+msgstr "Підписання документів"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__name
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__name
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__name
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__name
+msgid "Name"
+msgstr "Назва"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__sequence
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__sequence
+msgid "Sequence"
+msgstr "Послідовність"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__active
+msgid "Active"
+msgstr "Активний"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__description
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__description
+msgid "Description"
+msgstr "Опис"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__document_ids
+msgid "Documents"
+msgstr "Документи"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__job_position_ids
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__job_position_ids
+msgid "Job Positions"
+msgstr "Посади"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__department_ids
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__department_ids
+msgid "Departments"
+msgstr "Відділи"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__company_id
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__company_id
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__company_id
+msgid "Company"
+msgstr "Компанія"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_template__process_count
+msgid "Active Processes"
+msgstr "Активні процеси"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__template_id
+msgid "Template"
+msgstr "Шаблон"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__signature_type
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__signature_type
+msgid "Signature Type"
+msgstr "Тип підпису"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__signature_type__idgovua
+msgid "id.gov.ua (Qualified Electronic Signature)"
+msgstr "id.gov.ua (Кваліфікований електронний підпис)"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__signature_type__sign
+msgid "Odoo Sign (Simple Electronic Signature)"
+msgstr "Odoo Sign (Простий електронний підпис)"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__signature_type__none
+msgid "No Signature Required"
+msgstr "Підпис не потрібен"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__document_type
+msgid "Document Type"
+msgstr "Тип документа"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__document_type__nda
+msgid "NDA"
+msgstr "NDA (Угода про нерозголошення)"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__document_type__contract
+msgid "Employment Contract"
+msgstr "Трудовий договір"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__document_type__policy
+msgid "Company Policy"
+msgstr "Політика компанії"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__document_type__regulation
+msgid "Regulation"
+msgstr "Регламент"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__document_type__training
+msgid "Training Material"
+msgstr "Навчальний матеріал"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_document__document_type__other
+msgid "Other"
+msgstr "Інше"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__is_blocking
+msgid "Blocking"
+msgstr "Блокуючий"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,help:employee_onboarding.field_onboarding_document__is_blocking
+msgid "If checked, next documents will not be available until this one is signed"
+msgstr "Якщо відмічено, наступні документи не будуть доступні до підписання цього"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__required
+msgid "Required"
+msgstr "Обов'язковий"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__sign_template_id
+msgid "Sign Template"
+msgstr "Шаблон Sign"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,help:employee_onboarding.field_onboarding_document__sign_template_id
+msgid "Template from Odoo Sign module"
+msgstr "Шаблон з модуля Odoo Sign"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__attachment_id
+msgid "Document Attachment"
+msgstr "Файл документа"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,help:employee_onboarding.field_onboarding_document__attachment_id
+msgid "PDF document for id.gov.ua signing"
+msgstr "PDF документ для підписання через id.gov.ua"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_document__requires_document_ids
+msgid "Requires Documents"
+msgstr "Потребує документів"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,help:employee_onboarding.field_onboarding_document__requires_document_ids
+msgid "Documents that must be signed before this one"
+msgstr "Документи, які повинні бути підписані перед цим"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__employee_id
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__employee_id
+msgid "Employee"
+msgstr "Співробітник"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__template_id
+msgid "Template"
+msgstr "Шаблон"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__state
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__state
+msgid "Status"
+msgstr "Статус"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_process__state__draft
+msgid "Draft"
+msgstr "Чернетка"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_process__state__in_progress
+msgid "In Progress"
+msgstr "В процесі"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_process__state__blocked
+msgid "Blocked"
+msgstr "Заблоковано"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_process__state__done
+msgid "Completed"
+msgstr "Завершено"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_process__state__cancelled
+msgid "Cancelled"
+msgstr "Скасовано"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__start_date
+msgid "Start Date"
+msgstr "Дата початку"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__expected_end_date
+msgid "Expected End Date"
+msgstr "Очікувана дата завершення"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__actual_end_date
+msgid "Actual End Date"
+msgstr "Фактична дата завершення"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__signing_ids
+msgid "Document Signings"
+msgstr "Підписання документів"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__progress
+msgid "Progress (%)"
+msgstr "Прогрес (%)"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__responsible_id
+msgid "Responsible HR"
+msgstr "Відповідальний HR"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_process__notes
+msgid "Notes"
+msgstr "Примітки"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_signing__state__pending
+msgid "Pending"
+msgstr "Очікує"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_signing__state__available
+msgid "Available"
+msgstr "Доступний"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_signing__state__in_progress
+msgid "Signing in Progress"
+msgstr "Підписання в процесі"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_signing__state__signed
+msgid "Signed"
+msgstr "Підписано"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_signing__state__rejected
+msgid "Rejected"
+msgstr "Відхилено"
+
+#. module: employee_onboarding
+#: model:ir.model.fields.selection,name:employee_onboarding.selection__onboarding_signing__state__expired
+msgid "Expired"
+msgstr "Прострочено"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__process_id
+msgid "Onboarding Process"
+msgstr "Процес онбордингу"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__document_id
+msgid "Document"
+msgstr "Документ"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__sign_request_id
+msgid "Sign Request"
+msgstr "Запит на підпис"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__sign_request_item_id
+msgid "Sign Request Item"
+msgstr "Елемент запиту на підпис"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__idgovua_transaction_id
+msgid "id.gov.ua Transaction ID"
+msgstr "ID транзакції id.gov.ua"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__idgovua_signature_data
+msgid "Signature Data"
+msgstr "Дані підпису"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__signed_document_id
+msgid "Signed Document"
+msgstr "Підписаний документ"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__signing_date
+msgid "Signing Date"
+msgstr "Дата підписання"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__signature_hash
+msgid "Signature Hash"
+msgstr "Хеш підпису"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__ip_address
+msgid "IP Address"
+msgstr "IP адреса"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__available_date
+msgid "Available Since"
+msgstr "Доступний з"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__expiry_date
+msgid "Expiry Date"
+msgstr "Дата закінчення"
+
+#. module: employee_onboarding
+#: model:ir.model.fields,field_description:employee_onboarding.field_onboarding_signing__rejection_reason
+msgid "Rejection Reason"
+msgstr "Причина відхилення"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_template.py:0
+#, python-format
+msgid "Document sequences must be unique within a template."
+msgstr "Послідовність документів повинна бути унікальною в межах шаблону."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_template.py:0
+#, python-format
+msgid "Sign Template is required for Odoo Sign signature type."
+msgstr "Шаблон Sign обов'язковий для типу підпису Odoo Sign."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_template.py:0
+#, python-format
+msgid "Document attachment is required for id.gov.ua signature type."
+msgstr "Файл документа обов'язковий для типу підпису id.gov.ua."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_template.py:0
+#, python-format
+msgid "A document cannot require itself."
+msgstr "Документ не може залежати від самого себе."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_template.py:0
+#, python-format
+msgid "Circular dependency detected in document requirements."
+msgstr "Виявлено циклічну залежність у вимогах до документів."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_process.py:0
+#, python-format
+msgid "New Onboarding Process"
+msgstr "Новий процес онбордингу"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_process.py:0
+#, python-format
+msgid "Cannot complete. The following required documents are not signed: %s"
+msgstr "Неможливо завершити. Наступні обов'язкові документи не підписані: %s"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_process.py:0
+#, python-format
+msgid "This onboarding process is overdue. Expected completion: %s"
+msgstr "Цей процес онбордингу прострочений. Очікуване завершення: %s"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_process.py:0
+#, python-format
+msgid "Overdue Onboarding Process"
+msgstr "Прострочений процес онбордингу"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "New Signing"
+msgstr "Нове підписання"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "Required documents must be signed first."
+msgstr "Спочатку потрібно підписати обов'язкові документи."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "Sign template is not configured for this document."
+msgstr "Шаблон Sign не налаштований для цього документа."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "Employee must have a related user with partner."
+msgstr "Співробітник повинен мати пов'язаного користувача з партнером."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "Document attachment is not configured."
+msgstr "Файл документа не налаштований."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "Document is not ready for signing."
+msgstr "Документ не готовий до підписання."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/onboarding_signing.py:0
+#, python-format
+msgid "Signature verification failed."
+msgstr "Перевірка підпису не вдалась."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Missing signature or certificate data"
+msgstr "Відсутні дані підпису або сертифіката"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Certificate not yet valid"
+msgstr "Сертифікат ще не дійсний"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Certificate has expired"
+msgstr "Термін дії сертифіката закінчився"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Invalid certificate format: %s"
+msgstr "Невірний формат сертифіката: %s"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Missing signature components"
+msgstr "Відсутні компоненти підпису"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "id.gov.ua API is not configured"
+msgstr "API id.gov.ua не налаштований"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Failed to create signing session: %s"
+msgstr "Не вдалося створити сесію підписання: %s"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Connection error: %s"
+msgstr "Помилка з'єднання: %s"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/models/idgovua_helper.py:0
+#, python-format
+msgid "Failed to get session status: %s"
+msgstr "Не вдалося отримати статус сесії: %s"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/controllers/portal.py:0
+#, python-format
+msgid "Access denied"
+msgstr "Доступ заборонено"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/controllers/portal.py:0
+#, python-format
+msgid "Document signed successfully"
+msgstr "Документ успішно підписано"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/controllers/portal.py:0
+#, python-format
+msgid "Document rejected"
+msgstr "Документ відхилено"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_my_onboarding
+msgid "No onboarding processes found."
+msgstr "Процеси онбордингу не знайдені."
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_my_onboarding
+msgid "Process"
+msgstr "Процес"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_my_onboarding
+msgid "Progress"
+msgstr "Прогрес"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Documents Ready for Signing"
+msgstr "Документи готові до підписання"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Sign Now"
+msgstr "Підписати зараз"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Signing in Progress"
+msgstr "Підписання в процесі"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Waiting for signature..."
+msgstr "Очікування підпису..."
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Signed Documents"
+msgstr "Підписані документи"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Signed on"
+msgstr "Підписано"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Download"
+msgstr "Завантажити"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "Locked Documents"
+msgstr "Заблоковані документи"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_onboarding_page
+msgid "These documents will become available after you complete the required documents above."
+msgstr "Ці документи стануть доступними після того, як ви завершите обов'язкові документи вище."
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Sign Document:"
+msgstr "Підписати документ:"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Signature Type:"
+msgstr "Тип підпису:"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Qualified Electronic Signature via id.gov.ua"
+msgstr "Кваліфікований електронний підпис через id.gov.ua"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Simple Electronic Signature"
+msgstr "Простий електронний підпис"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Document Description"
+msgstr "Опис документа"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Download and Review Document"
+msgstr "Завантажити та переглянути документ"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Important:"
+msgstr "Важливо:"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Please ensure you have your id.gov.ua credentials ready before proceeding."
+msgstr "Будь ласка, переконайтеся, що у вас готові облікові дані id.gov.ua перед продовженням."
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Sign with id.gov.ua"
+msgstr "Підписати через id.gov.ua"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.portal_signing_page
+msgid "Back to Onboarding"
+msgstr "Повернутися до онбордингу"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_template_form
+msgid "Create your first onboarding template"
+msgstr "Створіть свій перший шаблон онбордингу"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_template_form
+msgid "Define document sequences and requirements for new employees."
+msgstr "Визначте послідовність документів та вимоги для нових співробітників."
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_process_form
+msgid "Start a new onboarding process"
+msgstr "Почати новий процес онбордингу"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_process_form
+msgid "Create an onboarding process for a new employee."
+msgstr "Створіть процес онбордингу для нового співробітника."
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_process_form
+msgid "Start Process"
+msgstr "Почати процес"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_process_form
+msgid "Complete"
+msgstr "Завершити"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_process_form
+msgid "Cancel"
+msgstr "Скасувати"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_process_form
+msgid "Make Available"
+msgstr "Зробити доступним"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_signing_form
+msgid "Portal View"
+msgstr "Вигляд порталу"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_signing_form
+msgid "Signature Details"
+msgstr "Деталі підпису"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_signing_form
+msgid "Odoo Sign"
+msgstr "Odoo Sign"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_signing_form
+msgid "id.gov.ua"
+msgstr "id.gov.ua"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_signing_form
+msgid "Rejection"
+msgstr "Відхилення"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_document_form
+msgid "Access Control"
+msgstr "Контроль доступу"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_document_form
+msgid "Dependencies"
+msgstr "Залежності"
+
+#. module: employee_onboarding
+#: model_terms:ir.ui.view,arch_db:employee_onboarding.view_onboarding_document_form
+msgid "Signature Configuration"
+msgstr "Налаштування підпису"
+
+#. module: employee_onboarding
+#: model:mail.template,subject:employee_onboarding.mail_template_onboarding_start
+msgid "Welcome! Your onboarding process has started"
+msgstr "Ласкаво просимо! Ваш процес адаптації розпочато"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Dear"
+msgstr "Шановний(а)"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Welcome to"
+msgstr "Ласкаво просимо до"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Your onboarding process has been started. Please visit your portal to review and sign the required documents."
+msgstr "Ваш процес адаптації розпочато. Будь ласка, відвідайте ваш портал для перегляду та підписання необхідних документів."
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "View Onboarding Portal"
+msgstr "Переглянути портал онбордингу"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Process:"
+msgstr "Процес:"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Expected completion:"
+msgstr "Очікуване завершення:"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Not set"
+msgstr "Не встановлено"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "If you have any questions, please contact your HR representative:"
+msgstr "Якщо у вас є питання, будь ласка, зв'яжіться з вашим представником HR:"
+
+#. module: employee_onboarding
+#: model:mail.template,body_html:employee_onboarding.mail_template_onboarding_start
+msgid "Best regards,"
+msgstr "З повагою,"
+
+#. module: employee_onboarding
+#: model:res.groups,name:employee_onboarding.group_onboarding_manager
+msgid "Onboarding Manager"
+msgstr "Менеджер онбордингу"
+
+#. module: employee_onboarding
+#: model:res.groups,name:employee_onboarding.group_onboarding_user
+msgid "Onboarding User"
+msgstr "Користувач онбордингу"
+
+#. module: employee_onboarding
+#: model:ir.cron,name:employee_onboarding.ir_cron_check_sign_status
+msgid "Onboarding: Check Sign Request Status"
+msgstr "Онбординг: Перевірка статусу запиту на підпис"
+
+#. module: employee_onboarding
+#: model:ir.cron,name:employee_onboarding.ir_cron_check_overdue_processes
+msgid "Onboarding: Check Overdue Processes"
+msgstr "Онбординг: Перевірка прострочених процесів"
+
+#. module: employee_onboarding
+#: model_terms:ir.actions.act_window,help:employee_onboarding.action_onboarding_template
+msgid "Create your first onboarding document"
+msgstr "Створіть свій перший документ онбордингу"
+
+#. module: employee_onboarding
+#: model_terms:ir.actions.act_window,help:employee_onboarding.action_onboarding_template
+msgid "Define documents that employees need to review and sign during onboarding."
+msgstr "Визначте документи, які співробітники повинні переглянути та підписати під час адаптації."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Connecting to id.gov.ua..."
+msgstr "Підключення до id.gov.ua..."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Signing was cancelled or failed"
+msgstr "Підписання було скасовано або не вдалось"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "An error occurred during signing"
+msgstr "Сталася помилка під час підписання"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Failed to load id.gov.ua SDK"
+msgstr "Не вдалося завантажити SDK id.gov.ua"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Signing failed"
+msgstr "Підписання не вдалося"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Manual Signing"
+msgstr "Ручне підписання"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Please sign the document using your id.gov.ua credentials."
+msgstr "Будь ласка, підпишіть документ використовуючи ваші облікові дані id.gov.ua."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Transaction ID"
+msgstr "ID транзакції"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Document Hash (SHA-256)"
+msgstr "Хеш документа (SHA-256)"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Paste Signature"
+msgstr "Вставити підпис"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Paste your signature here..."
+msgstr "Вставте ваш підпис тут..."
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Submit Signature"
+msgstr "Надіслати підпис"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Please enter a signature"
+msgstr "Будь ласка, введіть підпис"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Signing cancelled"
+msgstr "Підписання скасовано"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "Please provide a reason for rejection:"
+msgstr "Будь ласка, вкажіть причину відхилення:"
+
+#. module: employee_onboarding
+#: code:addons/employee_onboarding/static/src/js/portal_onboarding.js:0
+#, python-format
+msgid "An error occurred: "
+msgstr "Сталася помилка: "
